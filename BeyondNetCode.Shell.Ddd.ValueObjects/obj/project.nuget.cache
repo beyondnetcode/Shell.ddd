@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "28n8uqS+ei8=",
+  "success": true,
+  "projectFilePath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.ValueObjects/BeyondNetCode.Shell.Ddd.ValueObjects.csproj",
+  "expectedPackageFiles": [
+    "/Users/beyondnet/.nuget/packages/mediatr/12.4.1/mediatr.12.4.1.nupkg.sha512",
+    "/Users/beyondnet/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/beyondnet/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

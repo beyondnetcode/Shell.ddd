@@ -11,7 +11,7 @@
       <img src="https://img.shields.io/badge/NuGet-BeyondNetCode-blue" alt="NuGet" />
     </a>
     <a href="https://github.com/beyondnetcode/Shell.ddd/actions">
-      <img src="https://github.com/beyondnetcode/Shell.ddd/workflows/CI%20/%20CD/badge.svg" alt="Build" />
+      <img src="https://github.com/beyondnetcode/Shell.ddd/actions/workflows/build.yml/badge.svg" alt="Build" />
     </a>
   </p>
 </div>
