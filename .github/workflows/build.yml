@@ -1,12 +1,11 @@
-name: CI / CD
+name: CI
 
 on:
   push:
     branches: [main, develop]
+    tags: ['v*']
   pull_request:
     branches: [main, develop]
-  tags:
-    - 'v*'
 
 env:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
@@ -59,7 +58,7 @@ jobs:
     name: Determine Version
     runs-on: ubuntu-latest
     needs: build-and-test
-    if: github.event_name == 'push' || github.event_name == 'tag'
+    if: github.event_name == 'push'
     outputs:
       version: ${{ steps.version.outputs.version }}
       is_release: ${{ steps.version.outputs.is_release }}
@@ -89,10 +88,12 @@ jobs:
     if: needs.version.outputs.is_release == 'true'
     strategy:
       matrix:
+        # Folder and assembly name match, so one value drives both the csproj
+        # path and the artifact name (artifact names cannot contain "/").
         project:
-          - src/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj
-          - src/BeyondNetCode.Shell.Ddd.ValueObjects/BeyondNetCode.Shell.Ddd.ValueObjects.csproj
-          - src/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj
+          - BeyondNetCode.Shell.Ddd
+          - BeyondNetCode.Shell.Ddd.ValueObjects
+          - BeyondNetCode.Shell.Ddd.AutoMapper
     steps:
       - uses: actions/checkout@v4
 
@@ -103,10 +104,9 @@ jobs:
 
       - name: Pack
         run: |
-          dotnet pack "${{ matrix.project }}" \
+          dotnet pack "${{ matrix.project }}/${{ matrix.project }}.csproj" \
             -c Release \
-            --version:${{ needs.version.outputs.version }} \
-            --no-build \
+            -p:PackageVersion=${{ needs.version.outputs.version }} \
             -p:PackageOutputPath=${{ github.workspace }}/nupkgs
 
       - name: Upload artifacts
@@ -149,7 +149,7 @@ jobs:
   release:
     name: Create GitHub Release
     runs-on: ubuntu-latest
-    needs: [version]
+    needs: [version, publish]
     if: needs.version.outputs.is_release == 'true'
     steps:
       - uses: actions/checkout@v4

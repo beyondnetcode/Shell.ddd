@@ -1,0 +1,13 @@
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/bin/Release/net10.0/BeyondNetCode.Shell.Ddd.deps.json
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/bin/Release/net10.0/BeyondNetCode.Shell.Ddd.dll
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/bin/Release/net10.0/BeyondNetCode.Shell.Ddd.pdb
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.csproj.AssemblyReference.cache
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.GeneratedMSBuildEditorConfig.editorconfig
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.AssemblyInfoInputs.cache
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.AssemblyInfo.cs
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.csproj.CoreCompileInputs.cache
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.sourcelink.json
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.dll
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/refint/BeyondNetCode.Shell.Ddd.dll
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/BeyondNetCode.Shell.Ddd.pdb
+/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/obj/Release/net10.0/ref/BeyondNetCode.Shell.Ddd.dll

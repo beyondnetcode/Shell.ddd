@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BeyondNetCode.Shell.Ddd.AutoMapper</id>
+    <version>9.9.9-test</version>
+    <title>BeyondNetCode.Shell.Ddd.AutoMapper</title>
+    <authors>BeyondNetCode.Shell.Ddd.AutoMapper</authors>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/beyondnetcode/Shell.ddd</projectUrl>
+    <description>Extension for Automapper, supporting BeyondNetCode.Shell.Ddd</description>
+    <copyright>BeyondNet</copyright>
+    <tags>Ddd, AutoMapper</tags>
+    <repository type="git" url="https://github.com/beyondnetcode/Shell.ddd" commit="4ac6fbc62dc133b4f1d492bc0c2913dc3a6c63d0" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="BeyondNetCode.Shell.Ddd" version="9.9.9-test" exclude="Build,Analyzers" />
+        <dependency id="AutoMapper" version="12.0.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/bin/Release/net10.0/BeyondNetCode.Shell.Ddd.AutoMapper.dll" target="lib/net10.0/BeyondNetCode.Shell.Ddd.AutoMapper.dll" />
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/LICENSE" target="/LICENSE" />
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/README.md" target="README.md" />
+  </files>
+</package>

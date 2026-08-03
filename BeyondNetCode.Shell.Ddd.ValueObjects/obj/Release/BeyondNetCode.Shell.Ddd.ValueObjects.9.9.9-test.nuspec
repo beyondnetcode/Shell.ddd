@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>BeyondNetCode.Shell.Ddd.ValueObjects</id>
+    <version>9.9.9-test</version>
+    <title>BeyondNetCode.Shell.Ddd.ValueObjects</title>
+    <authors>BeyondNetCode.Shell.Ddd.ValueObjects</authors>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <readme>README.md</readme>
+    <description>Package Description</description>
+    <copyright>BeyondNet</copyright>
+    <repository type="git" commit="4ac6fbc62dc133b4f1d492bc0c2913dc3a6c63d0" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="BeyondNetCode.Shell.Ddd" version="9.9.9-test" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.ValueObjects/bin/Release/net10.0/BeyondNetCode.Shell.Ddd.ValueObjects.dll" target="lib/net10.0/BeyondNetCode.Shell.Ddd.ValueObjects.dll" />
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/LICENSE" target="/LICENSE" />
+    <file src="/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/README.md" target="README.md" />
+  </files>
+</package>
