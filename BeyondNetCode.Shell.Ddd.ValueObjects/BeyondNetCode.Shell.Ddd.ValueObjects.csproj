@@ -7,7 +7,10 @@
     <AssemblyName>BeyondNetCode.Shell.Ddd.ValueObjects</AssemblyName>
     <RootNamespace>BeyondNetCode.Shell.Ddd.ValueObjects</RootNamespace>
     <Title>BeyondNetCode.Shell.Ddd.ValueObjects</Title>
+    <Description>Ready-made value objects for BeyondNetCode.Shell.Ddd: string, int, decimal, bool and audit primitives, with composable validators for identifiers and string length.</Description>
     <Copyright>BeyondNet</Copyright>
+    <PackageProjectUrl>https://github.com/beyondnetcode/Shell.ddd</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/beyondnetcode/Shell.ddd</RepositoryUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <Version>1.0.0</Version>
