@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "BeyondNetCode.Shell.Ddd/1.1.0": {
+      "BeyondNetCode.Shell.Ddd/1.0.0": {
         "dependencies": {
           "MediatR": "12.4.1"
         },
@@ -45,7 +45,7 @@
     }
   },
   "libraries": {
-    "BeyondNetCode.Shell.Ddd/1.1.0": {
+    "BeyondNetCode.Shell.Ddd/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

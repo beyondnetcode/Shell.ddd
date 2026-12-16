@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "R+ex9itvZ1k=",
+  "dgSpecHash": "qJtOf+T9+FE=",
   "success": true,
-  "projectFilePath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj",
+  "projectFilePath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj",
   "expectedPackageFiles": [
     "/Users/beyondnet/.nuget/packages/mediatr/12.4.1/mediatr.12.4.1.nupkg.sha512",
     "/Users/beyondnet/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",

@@ -6,10 +6,10 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "BeyondNetCode.Shell.Ddd.AutoMapper/1.1.0": {
+      "BeyondNetCode.Shell.Ddd.AutoMapper/1.0.0": {
         "dependencies": {
           "AutoMapper": "12.0.1",
-          "BeyondNetCode.Shell.Ddd": "1.1.0"
+          "BeyondNetCode.Shell.Ddd": "9.9.9-test"
         },
         "runtime": {
           "BeyondNetCode.Shell.Ddd.AutoMapper.dll": {}
@@ -51,21 +51,21 @@
           }
         }
       },
-      "BeyondNetCode.Shell.Ddd/1.1.0": {
+      "BeyondNetCode.Shell.Ddd/9.9.9-test": {
         "dependencies": {
           "MediatR": "12.4.1"
         },
         "runtime": {
           "BeyondNetCode.Shell.Ddd.dll": {
-            "assemblyVersion": "1.1.0.0",
-            "fileVersion": "1.1.0.0"
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       }
     }
   },
   "libraries": {
-    "BeyondNetCode.Shell.Ddd.AutoMapper/1.1.0": {
+    "BeyondNetCode.Shell.Ddd.AutoMapper/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -98,7 +98,7 @@
       "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.0",
       "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
     },
-    "BeyondNetCode.Shell.Ddd/1.1.0": {
+    "BeyondNetCode.Shell.Ddd/9.9.9-test": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
