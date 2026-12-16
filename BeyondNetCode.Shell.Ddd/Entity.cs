@@ -1,4 +1,4 @@
-﻿using BeyondNetCode.Shell.Ddd.Rules;
+using BeyondNetCode.Shell.Ddd.Rules;
 using BeyondNetCode.Shell.Ddd.Interfaces;
 using BeyondNetCode.Shell.Ddd.Extensions;
 using BeyondNetCode.Shell.Ddd.Rules.Impl;
@@ -29,7 +29,8 @@ namespace BeyondNetCode.Shell.Ddd
 
         public IdValueObject SetId(string id)
         {
-            return IdValueObject.Load(id);
+            Id = IdValueObject.Load(id);
+            return Id;
         }
 
         public BrokenRulesManager BrokenRules { get;  }

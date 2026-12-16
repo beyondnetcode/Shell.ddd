@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "AutoMapper/12.0.1": {
@@ -61,7 +61,7 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "BeyondNetCode.Shell.Ddd/9.9.9-test": {
+      "BeyondNetCode.Shell.Ddd/1.1.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
@@ -155,7 +155,7 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "BeyondNetCode.Shell.Ddd/9.9.9-test": {
+    "BeyondNetCode.Shell.Ddd/1.1.0": {
       "type": "project",
       "path": "../BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj",
       "msbuildProject": "../BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj"
@@ -164,20 +164,20 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "AutoMapper >= 12.0.1",
-      "BeyondNetCode.Shell.Ddd >= 9.9.9-test"
+      "BeyondNetCode.Shell.Ddd >= 1.1.0"
     ]
   },
   "packageFolders": {
     "/Users/beyondnet/.nuget/packages/": {}
   },
   "project": {
-    "version": "9.9.9-test",
+    "version": "1.1.0",
     "restore": {
-      "projectUniqueName": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "projectUniqueName": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
       "projectName": "BeyondNetCode.Shell.Ddd.AutoMapper",
-      "projectPath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "projectPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
       "packagesPath": "/Users/beyondnet/.nuget/packages/",
-      "outputPath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/obj/",
+      "outputPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/beyondnet/.nuget/NuGet/NuGet.Config"
@@ -190,10 +190,11 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj": {
-              "projectPath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj"
+            "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj": {
+              "projectPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd/BeyondNetCode.Shell.Ddd.csproj"
             }
           }
         }
@@ -208,10 +209,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
           "AutoMapper": {
@@ -235,7 +237,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.201/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.403/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -514,6 +516,26 @@
     }
   },
   "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1903",
       "level": "Warning",

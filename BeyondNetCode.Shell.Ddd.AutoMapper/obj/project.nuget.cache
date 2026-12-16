@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "My0g3ZUgBtY=",
+  "dgSpecHash": "qiiAdQaegBs=",
   "success": true,
-  "projectFilePath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+  "projectFilePath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
   "expectedPackageFiles": [
     "/Users/beyondnet/.nuget/packages/automapper/12.0.1/automapper.12.0.1.nupkg.sha512",
     "/Users/beyondnet/.nuget/packages/mediatr/12.4.1/mediatr.12.4.1.nupkg.sha512",
@@ -13,10 +13,34 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
-      "projectPath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh",
+      "projectPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
       "warningLevel": 1,
-      "filePath": "/private/tmp/claude-501/-Users-beyondnet-Source-beyondnetcode/e491753a-94e4-4868-8636-0181a8dcb42d/scratchpad/Shell.ddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "filePath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-gpwp-5797-mjff",
+      "projectPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "warningLevel": 1,
+      "filePath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "El paquete \"AutoMapper\" 12.0.1 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
+      "warningLevel": 1,
+      "filePath": "/private/tmp/claude-501/s/314780924745/scratchpad/shellddd/BeyondNetCode.Shell.Ddd.AutoMapper/BeyondNetCode.Shell.Ddd.AutoMapper.csproj",
       "libraryId": "AutoMapper",
       "targetGraphs": [
         "net10.0"
