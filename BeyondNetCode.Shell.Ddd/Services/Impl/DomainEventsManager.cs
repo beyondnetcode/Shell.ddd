@@ -1,4 +1,4 @@
-﻿using BeyondNetCode.Shell.Ddd.Interfaces;
+using BeyondNetCode.Shell.Ddd.Interfaces;
 
 namespace BeyondNetCode.Shell.Ddd.Services.Impl
 {
@@ -63,17 +63,14 @@ namespace BeyondNetCode.Shell.Ddd.Services.Impl
         /// <param name="domainEvent">The domain event to apply.</param>
         /// <param name="isNew">Indicates whether the event is new.</param>
         /// <exception cref="ArgumentNullException">Thrown when <paramref name="domainEvent"/> is null.</exception>
-        /// <exception cref="InvalidOperationException">Thrown when the Apply method is missing for the domain event type.</exception>
         public void ApplyChange(IDomainEvent domainEvent, bool isNew)
         {
             ArgumentNullException.ThrowIfNull(domainEvent, nameof(domainEvent));    
 
+            // Apply is optional: an aggregate that does not rebuild its state from events
+            // (it is not event sourced) only records them.
             var method = GetType().GetMethod("Apply", BindingFlags.Instance | BindingFlags.NonPublic, null, new Type[] { domainEvent.GetType() }, null);
-
-            if (method == null)
-                throw new InvalidOperationException($"Missing Apply method for {domainEvent.GetType()}");
-
-            method.Invoke(this, new object[] { domainEvent });
+            method?.Invoke(this, new object[] { domainEvent });
 
             if (isNew)
             {

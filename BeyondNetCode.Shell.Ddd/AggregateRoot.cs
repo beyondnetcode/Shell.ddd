@@ -7,16 +7,16 @@ namespace BeyondNetCode.Shell.Ddd
     /// <summary>
     /// Represents the base class for aggregate roots in the domain-driven design.
     /// </summary>
-    /// <typeparam name="TAggegateRoot">The type of the aggregate root.</typeparam>
+    /// <typeparam name="TAggregateRoot">The type of the aggregate root.</typeparam>
     /// <typeparam name="TProps">The type of the properties of the aggregate root.</typeparam>
-    public abstract class AggregateRoot<TAggegateRoot, TProps> : Entity<TAggegateRoot, TProps>, IAggregateRoot 
-                       where TAggegateRoot : class
+    public abstract class AggregateRoot<TAggregateRoot, TProps> : Entity<TAggregateRoot, TProps>, IAggregateRoot 
+                       where TAggregateRoot : class
                        where TProps : class, IProps
     {
         public int Version { get; set; }
 
         /// <summary>
-        /// Initializes a new instance of the <see cref="AggregateRoot{TAggegateRoot, TProps}"/> class.
+        /// Initializes a new instance of the <see cref="AggregateRoot{TAggregateRoot, TProps}"/> class.
         /// </summary>
         /// <param name="props">The properties of the aggregate root.</param>
         protected AggregateRoot(TProps props) : base(props)
