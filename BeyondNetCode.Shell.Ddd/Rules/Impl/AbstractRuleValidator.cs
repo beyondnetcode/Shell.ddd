@@ -30,6 +30,9 @@ namespace BeyondNetCode.Shell.Ddd.Rules.Impl
         /// <returns>A read-only collection of broken rules.</returns>
         public ReadOnlyCollection<BrokenRule> Validate(RuleContext? context)
         {
+            // A new list on each pass: old results are not reported again nor changed for whoever holds them.
+            brokenRules = new List<BrokenRule>();
+
             if (Subject != null)
             {
                 AddRules(context);
