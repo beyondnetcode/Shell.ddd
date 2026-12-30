@@ -40,7 +40,7 @@ dotnet add package BeyondNetCode.Shell.Ddd.AutoMapper
 | Package | Description | NuGet |
 |---------|-------------|-------|
 | `BeyondNetCode.Shell.Ddd` | Core DDD abstractions (Entity, AggregateRoot, DomainEvents, Rules) | [link](https://www.nuget.org/packages/BeyondNetCode.Shell.Ddd) |
-| `BeyondNetCode.Shell.Ddd.ValueObjects` | Pre-built value objects (IdValueObject, AuditValueObject, Validators) | [link](https://www.nuget.org/packages/BeyondNetCode.Shell.Ddd.ValueObjects) |
+| `BeyondNetCode.Shell.Ddd.ValueObjects` | Common value objects to use or derive from (`RuledStringValueObject`, `EntityIdValueObject`, `ActorIdValueObject`, `EmailValueObject`, `CountryCodeValueObject`, `CurrencyCodeValueObject`, `AuditValueObject`) and validators | [link](https://www.nuget.org/packages/BeyondNetCode.Shell.Ddd.ValueObjects) |
 | `BeyondNetCode.Shell.Ddd.AutoMapper` | AutoMapper integration for DDD entities | [link](https://www.nuget.org/packages/BeyondNetCode.Shell.Ddd.AutoMapper) |
 
 ## Features
