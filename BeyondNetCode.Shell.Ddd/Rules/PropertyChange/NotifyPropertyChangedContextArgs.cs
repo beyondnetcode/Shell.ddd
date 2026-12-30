@@ -1,4 +1,4 @@
-﻿namespace BeyondNetCode.Shell.Ddd.Rules.PropertyChange
+namespace BeyondNetCode.Shell.Ddd.Rules.PropertyChange
 {
     public sealed class NotifyPropertyChangedContextArgs
     {
@@ -9,7 +9,13 @@
         /// <summary>
         /// Gets the previous value of the changed property.
         /// </summary>
-        public object PreviusValue { get; }
+        public object PreviousValue { get; }
+
+        /// <summary>
+        /// Misspelled alias of <see cref="PreviousValue"/>, kept for backward compatibility.
+        /// </summary>
+        [Obsolete("Use PreviousValue. This alias will be removed in 2.0.0.")]
+        public object PreviusValue => PreviousValue;
         /// <summary>
         /// Gets the current value of the changed property.
         /// </summary>
@@ -18,12 +24,12 @@
         /// <summary>
         /// Initializes a new instance of the <see cref="NotifyPropertyChangedContextArgs"/> class.
         /// </summary>
-        /// <param name="previusValue">Previous value of the changed property.</param>
+        /// <param name="previousValue">Previous value of the changed property.</param>
         /// <param name="newValue">Current value of the changed property.</param>
-        public NotifyPropertyChangedContextArgs(object previusValue, object newValue)
+        public NotifyPropertyChangedContextArgs(object previousValue, object newValue)
         {
             Handled = false;
-            PreviusValue = previusValue;
+            PreviousValue = previousValue;
             NewValue = newValue;
         }
     }

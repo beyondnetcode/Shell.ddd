@@ -1,4 +1,4 @@
-﻿using BeyondNetCode.Shell.Ddd.Rules;
+using BeyondNetCode.Shell.Ddd.Rules;
 using BeyondNetCode.Shell.Ddd.Rules.Impl;
 
 namespace BeyondNetCode.Shell.Ddd.ValueObjects.Validators
@@ -6,11 +6,11 @@ namespace BeyondNetCode.Shell.Ddd.ValueObjects.Validators
     /// <summary>
     /// Validates that a string value object meets the minimum length requirement.
     /// </summary>
-    public class StringMinLenghtValidator : AbstractRuleValidator<ValueObject<string>>
+    public class StringMinLengthValidator : AbstractRuleValidator<ValueObject<string>>
     {
         private readonly int _minLength;
 
-        public StringMinLenghtValidator(ValueObject<string> subject, int minLength) : base(subject)
+        public StringMinLengthValidator(ValueObject<string> subject, int minLength) : base(subject)
         {
             _minLength = minLength;
         }
@@ -26,4 +26,14 @@ namespace BeyondNetCode.Shell.Ddd.ValueObjects.Validators
         }
     }
 
+    /// <summary>
+    /// Misspelled alias of <see cref="StringMinLengthValidator"/>, kept for backward compatibility.
+    /// </summary>
+    [Obsolete("Use StringMinLengthValidator. This alias will be removed in 2.0.0.")]
+    public class StringMinLenghtValidator : StringMinLengthValidator
+    {
+        public StringMinLenghtValidator(ValueObject<string> subject, int minLength) : base(subject, minLength)
+        {
+        }
+    }
 }

@@ -1,4 +1,6 @@
-﻿namespace BeyondNetCode.Shell.Ddd.Extensions
+using BeyondNetCode.Shell.Ddd.Services.Impl;
+
+namespace BeyondNetCode.Shell.Ddd.Extensions
 {
     /// <summary>
     /// Extension methods for the Mediator class.
@@ -20,8 +22,19 @@
             ArgumentNullException.ThrowIfNull(entity, nameof(entity));
 
             var type = entity.GetType();
+            var source = type.GetProperty(KeyNameDomainEvents)?.GetValue(entity);
 
-            if (type.GetProperty(KeyNameDomainEvents)?.GetValue(entity) is IEnumerable domainEvents)
+            // An aggregate root exposes a DomainEventsManager: publish its uncommitted
+            // changes and mark them as committed.
+            if (source is IDomainEventsManager manager)
+            {
+                var pending = manager.GetUncommittedChanges().Select(domainEvent => mediator.Publish(domainEvent)).ToList();
+                await Task.WhenAll(pending).ConfigureAwait(false);
+                manager.MarkChangesAsCommitted();
+                return;
+            }
+
+            if (source is IEnumerable domainEvents)
             {
                 var publishTasks = new List<Task>();
                 foreach (var domainEvent in domainEvents)

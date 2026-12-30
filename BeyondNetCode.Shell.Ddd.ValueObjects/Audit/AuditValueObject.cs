@@ -1,4 +1,4 @@
-﻿namespace BeyondNetCode.Shell.Ddd.ValueObjects.Audit
+namespace BeyondNetCode.Shell.Ddd.ValueObjects.Audit
 {
     public struct AuditProps
     {
@@ -25,8 +25,8 @@
             return new AuditValueObject(new AuditProps
             {
                 CreatedBy = createdBy,
-                CreatedAt = DateTime.Today.ToUniversalTime(),
-                TimeSpan = TimeSpan.FromTicks(DateTime.Today.Ticks).ToString(),
+                CreatedAt = DateTime.UtcNow,
+                TimeSpan = TimeSpan.FromTicks(DateTime.UtcNow.Ticks).ToString(),
             });
         }
 
@@ -42,8 +42,8 @@
                 CreatedBy = GetValue().CreatedBy,
                 CreatedAt = GetValue().CreatedAt,
                 UpdatedBy = updatedBy,
-                UpdatedAt = DateTime.Today.ToUniversalTime(),
-                TimeSpan = TimeSpan.FromTicks(DateTime.Today.Ticks).ToString(),
+                UpdatedAt = DateTime.UtcNow,
+                TimeSpan = TimeSpan.FromTicks(DateTime.UtcNow.Ticks).ToString(),
             });
         }
 
