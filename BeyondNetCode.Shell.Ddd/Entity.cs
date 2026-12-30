@@ -21,6 +21,11 @@ namespace BeyondNetCode.Shell.Ddd
         /// </summary>
         private TProps _props;
 
+        /// <summary>
+        /// The broken rules that the last validation added, so that the next one can remove them.
+        /// </summary>
+        private readonly List<BrokenRule> _validationRules = new();
+
         #endregion
 
         #region Properties 
@@ -114,17 +119,20 @@ namespace BeyondNetCode.Shell.Ddd
         }
 
         /// <summary>
-        /// Validates the entity.
+        /// Validates the entity. The rules found by an earlier validation are replaced; those added by hand to
+        /// <see cref="BrokenRules"/> stay until they are removed or cleared.
         /// </summary>
         public void Validate()
         {
             Guard();
 
+            RemoveValidationRules();
+
             // Add validators for Entity
             AddValidators();
 
             // Get broken rules for Entity
-            BrokenRules.Add(ValidatorRules.GetBrokenRules().ToList());
+            AddValidationRules(ValidatorRules.GetBrokenRules());
 
             if (BrokenRules.GetBrokenRules().Any())
             {
@@ -139,10 +147,27 @@ namespace BeyondNetCode.Shell.Ddd
 
             if (propsBrokenRules.Any())
             {
-                BrokenRules.Add(propsBrokenRules);
+                AddValidationRules(propsBrokenRules);
 
                 TrackingState.MarkAsDirty();
             }
+        }
+
+        private void RemoveValidationRules()
+        {
+            foreach (var rule in _validationRules)
+            {
+                BrokenRules.Remove(rule);
+            }
+
+            _validationRules.Clear();
+        }
+
+        private void AddValidationRules(IReadOnlyCollection<BrokenRule> rules)
+        {
+            BrokenRules.Add(rules);
+
+            _validationRules.AddRange(rules);
         }
 
         private void Guard()
